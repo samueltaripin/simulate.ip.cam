@@ -1,0 +1,33 @@
+# MediaMTX configuration for the IP camera simulator.
+logLevel: info
+
+# RTSP
+rtsp: yes
+rtspAddress: :8554
+
+# RTMP
+rtmp: yes
+rtmpAddress: :1935
+
+# HLS
+hls: yes
+hlsAddress: :8888
+hlsAlwaysRemux: yes
+hlsVariant: lowLatency
+hlsSegmentCount: 7
+hlsSegmentDuration: 1s
+hlsAllowOrigin: '*'
+
+# WebRTC
+webrtc: yes
+webrtcAddress: :8889
+webrtcAllowOrigin: '*'
+
+srt: no
+
+# Any path may be published/read - cameras are created dynamically by the backend.
+pathDefaults:
+  source: publisher
+
+paths:
+  all_others:

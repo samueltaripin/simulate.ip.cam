@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.angular/
+out-tsc/
+npm-debug.log*
+.env
+data/
+media/
+*.mp4
+*.mkv
+*.mov
+!frontend/src/assets/**
+.DS_Store
